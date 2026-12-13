@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.hp.arsjs.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "arsjs.refmap.json",
+  "mixins": [
+    "RitualRegistryMixin",
+    "RitualBrazierTileMixin",
+    "SourceManagerMixin",
+    "SourceUtilMixin"
+  ],
+  "client": [
+    "client.GuiSpellBookMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
