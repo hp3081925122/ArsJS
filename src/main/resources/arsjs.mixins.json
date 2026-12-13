@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "com.hp.arsjs.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "RitualRegistryMixin",
+    "RitualBrazierTileMixin",
+    "SourceManagerMixin",
+    "SourceUtilMixin"
+  ],
+  "client": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
